@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>京东影业传媒_影视出品与内容营销_品牌内容服务</title>
+<meta name="description" content="京东影业传媒专注影视出品、品牌内容营销与短剧制作，提供从创意策划、拍摄制作到发行传播的一站式服务，助力品牌讲好自己的故事。">
+<meta name="keywords" content="京东影业传媒,影视出品,品牌内容营销,短剧制作,影视制作公司">
+<link rel="canonical" href="https://www.jd-yingye.example/">
+<meta property="og:title" content="京东影业传媒_影视出品与内容营销_品牌内容服务">
+<meta property="og:description" content="京东影业传媒专注影视出品、品牌内容营销与短剧制作，提供一站式内容制作与传播服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f3b8f;
+  --brand-2:#2f6fdc;
+  --brand-soft:#e8eefc;
+  --accent:#e8524a;
+  --ink:#14181f;
+  --ink-2:#48505c;
+  --line:#dfe4ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,28,60,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:min(1140px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;color:var(--ink);font-size:.95rem;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand)}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:10px;
+  font-size:.92rem;font-weight:600;transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-2);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(47,111,220,.20),transparent 70%),
+    linear-gradient(180deg,#eef2fb 0%,#f5f7fb 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);padding:.28rem .75rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.28;margin:.1rem 0 .9rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-2);margin:0 0 1.4rem;max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,59,143,.25)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-visual{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.6rem .9rem;font-size:.85rem;font-weight:600;
+  color:var(--brand);box-shadow:0 6px 18px rgba(0,0,0,.12);
+}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;letter-spacing:-.01em}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.06rem;margin:0 0 .45rem}
+
+/* services */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d6f5}
+.card .num{font-size:.82rem;font-weight:800;color:var(--brand-2);letter-spacing:.08em}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.35rem 0 0}
+.card .tags{margin-top:.8rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.78rem;background:var(--brand-soft);color:var(--brand);padding:.15rem .6rem;border-radius:999px}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;background:#fff;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;width:11rem;background:transparent;color:var(--ink)}
+.search-box input:focus{width:13rem;transition:width .2s}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.work-meta{font-size:.8rem;color:var(--brand-2);font-weight:700}
+.work-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.work-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .72rem;
+  font-size:.82rem;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700}
+.mini-btn.liked{background:#fdeceb;border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty-note{color:var(--ink-2);font-size:.94rem;padding:1rem 0}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.split ul{margin:.8rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.45rem}
+.split li strong{color:var(--ink)}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.tl{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative}
+.tl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:var(--radius) 0 0 var(--radius);background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.tl b{display:block;color:var(--brand);font-size:1.05rem}
+.tl span{font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:600;color:var(--ink);
+}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:none}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s;}
+.faq-item.open .faq-a{max-height:260px;padding:0 1.1rem 1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:22px;padding:2.4rem 2rem;text-align:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:rgba(255,255,255,.9);max-width:52ch;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:#fff;border-color:#fff;color:var(--brand)}
+.cta .btn-ghost:hover{background:#eef2fb}
+
+/* footer */
+.site-footer{background:#101a33;color:#c6cfe4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a8b4cd}
+.site-footer ul{list-style:none;padding:0;margin:.4rem 0 0}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8291ad;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14181f;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media(max-width:1024px){
+  .cards,.works{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .5rem}
+  .header-cta{display:none}
+  .cards,.works,.split,.timeline,.footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .search-box input:focus{width:100%}
+  .hero{padding:2.2rem 0 2rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="京东影业传媒首页">
+      <span class="logo-mark">京影</span>
+      <span>京东影业传媒</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">核心业务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">项目咨询</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">影视出品 · 品牌内容营销</span>
+          <h1>京东影业传媒，让品牌故事<em>被看见、被记住</em></h1>
+          <p>京东影业传媒是一家聚焦影视出品与品牌内容营销的综合内容机构。我们以电影级镜头语言承接品牌传播需求，从创意策划、脚本打磨、拍摄制作到发行投放，提供全链路的一站式内容服务。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">查看代表作品</a>
+            <a class="btn btn-ghost" href="#services">了解服务能力</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://picsum.photos/seed/jdyyfilm/900/675" alt="京东影业传媒摄制现场，摄影机与灯光设备正在布置" width="900" height="675" loading="lazy">
+          <span class="hero-badge">年均交付内容项目 260+</span>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>12年</b><span>影视内容行业经验</span></div>
+        <div class="stat"><b>260+</b><span>年度内容项目交付</span></div>
+        <div class="stat"><b>38个</b><span>覆盖城市与拍摄基地</span></div>
+        <div class="stat"><b>4.9分</b><span>客户复购满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>京东影业传媒的核心业务</h2>
+        <p>围绕品牌传播的真实目标，我们把影视制作拆解为可执行、可衡量、可复用的模块，让每一分预算都落在内容质量与传播效率上。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>影视出品与长片制作</h3>
+          <p>面向院线短片、网络电影与品牌纪实长片的整体出品服务，覆盖剧本开发、导演组组建、拍摄统筹与后期完成，帮助品牌沉淀可长期使用的影像资产。</p>
+          <div class="tags"><span class="tag">剧本开发</span><span class="tag">导演统筹</span><span class="tag">后期完成</span></div>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>品牌内容营销</h3>
+          <p>以内容为核心线索规划传播节奏，把品牌理念转化为观众愿意看完的故事，并通过多平台分发、话题设计与效果复盘，形成内容到口碑的闭环。</p>
+          <div class="tags"><span class="tag">内容策略</span><span class="tag">话题设计</span><span class="tag">效果复盘</span></div>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>短剧与系列化短视频</h3>
+          <p>针对平台节奏打造系列短剧与竖屏内容，单集信息密度高、人物关系清晰，适合新品发布、年轻化沟通与常态化账号运营。</p>
+          <div class="tags"><span class="tag">竖屏短剧</span><span class="tag">系列内容</span><span class="tag">账号运营</span></div>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>纪录片与人物专访</h3>
+          <p>用克制而真实的镜头记录创业历程、工匠技艺与研发现场，多位主角、多机位同期录音，适合企业周年、公益与社会责任主题表达。</p>
+          <div class="tags"><span class="tag">同期录音</span><span class="tag">人物访谈</span><span class="tag">周年影像</span></div>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>TVC 广告片摄制</h3>
+          <p>从分镜到成片的全流程广告片制作，含产品特写、场景搭建、美术置景与调色合成，交付多版本时长以适配不同媒介投放。</p>
+          <div class="tags"><span class="tag">分镜脚本</span><span class="tag">美术置景</span><span class="tag">多版本交付</span></div>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>内容合规与版权服务</h3>
+          <p>在项目立项阶段介入合规审读，明确素材授权、音乐版权与肖像使用范围，为内容的长期复用和二次剪辑提供安全边界。</p>
+          <div class="tags"><span class="tag">素材授权</span><span class="tag">音乐版权</span><span class="tag">合规审读</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:#eef2fb">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>代表作品与合作案例</h2>
+        <p>以下为京东影业传媒近年交付的部分项目类型，按内容形态筛选，快速了解我们在不同题材下的制作方式与协作节奏。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="film">影视出品</button>
+        <button class="chip" data-filter="short">短剧内容</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="ad">广告片</button>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="works" id="workList">
+        <article class="work" data-cat="film" data-key="城市之光 院线短片 出品">
+          <img src="https://picsum.photos/seed/jdyy1/640/400" alt="影视出品项目《城市之光》院线短片海报，夜景街道与人物剪影" width="640" height="400" loading="lazy">
+          <div class="work-body">
+            <span class="work-meta">影视出品 · 院线短片</span>
+            <h3>城市之光</h3>
+            <p>以夜间城市为舞台的二十四分钟短片，从一个修灯人的视角讲述普通人的日常坚持，完成从剧本孵化到节展送审的完整出品流程。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="128">♥ 128</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="short" data-key="周五的会议室 竖屏短剧">
+          <img src="https://picsum.photos/seed/jdyy2/640/400" alt="短剧内容《周五的会议室》竖屏片场剧照，演员对戏" width="640" height="400" loading="lazy">
+          <div class="work-body">
+            <span class="work-meta">短剧内容 · 系列竖屏</span>
+            <h3>周五的会议室</h3>
+            <p>十二集竖屏轻喜剧，每集三分钟完成一个职场小高潮，人物关系清晰、信息密度高，适合平台化分发与品牌植入结合。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="342">♥ 342</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="doc" data-key="木纹之间 纪录片 人物专访">
+          <img src="https://picsum.photos/seed/jdyy3/640/400" alt="纪录片《木纹之间》拍摄现场，手艺人正在打磨木料" width="640" height="400" loading="lazy">
+          <div class="work-body">
+            <span class="work-meta">纪录片 · 人物专访</span>
+            <h3>木纹之间</h3>
+            <p>跟拍一位家具修复师九个月，用同期录音与自然光记录手艺的慢与执拗，最终成片成为品牌周年传播的核心内容。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="96">♥ 96</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="ad" data-key="清晨第一杯 TVC 广告片">
+          <img src="https://picsum.photos/seed/jdyy4/640/400" alt="广告片《清晨第一杯》拍摄现场，暖光下的产品特写镜头" width="640" height="400" loading="lazy">
+          <div class="work-body">
+            <span class="work-meta">广告片 · 电视广告</span>
+            <h3>清晨第一杯</h3>
+            <p>以自然光与浅景深构建日常质感，交付十五秒、三十秒与六秒三个版本，覆盖电视、电梯屏与信息流投放场景。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="215">♥ 215</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="film" data-key="海风笔记 品牌纪实长片">
+          <img src="https://picsum.photos/seed/jdyy5/640/400" alt="影视出品项目《海风笔记》拍摄花絮，海港渔船与摄制组" width="640" height="400" loading="lazy">
+          <div class="work-body">
+            <span class="work-meta">影视出品 · 品牌纪实</span>
+            <h3>海风笔记</h3>
+            <p>跟随一处渔港的四季变化，用长镜头与手持摄影呈现产业链上的人情往来，为地方品牌建立可信的地域叙事。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="472">♥ 472</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="short" data-key="十分钟接单 系列短剧">
+          <img src="https://picsum.photos/seed/jdyy6/640/400" alt="短剧《十分钟接单》片场剧照，外卖骑手与街景" width="640" height="400" loading="lazy">
+          <div class="work-body">
+            <span class="work-meta">短剧内容 · 生活喜剧</span>
+            <h3>十分钟接单</h3>
+            <p>围绕城市配送场景展开的十六条小故事，用轻快剪辑与真实街景，让年轻观众在笑声里认识一份日常劳动。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="188">♥ 188</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的作品，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2>关于京东影业传媒</h2>
+          <p>京东影业传媒成立于北京，是一家以内容品质为立身之本的影视出品与品牌内容营销机构。团队由导演、编剧、摄影、剪辑与制片组成，既懂镜头的语言，也懂传播的节奏。</p>
+          <p>我们相信，一部被记住的内容，往往来自对细节的耐心。因此每个项目都会在前期充分对齐目标，在拍摄现场保留创作的余量，在后期反复打磨节奏与声音。</p>
+          <ul>
+            <li><strong>一体化团队：</strong>创意、拍摄、后期与发行在同一套标准下协作，减少沟通损耗。</li>
+            <li><strong>透明化流程：</strong>从分镜到成片的关键节点均有确认环节，进度可视、成本可控。</li>
+            <li><strong>长期化资产：</strong>一次拍摄可拆解为多种时长与画幅，内容在后续投放中持续复用。</li>
+            <li><strong>合规化保障：</strong>素材授权、音乐版权与肖像使用在立项阶段即完成界定。</li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/jdyyteam/800/600" alt="京东影业传媒团队在会议中讨论分镜脚本与拍摄计划" width="800" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="background:#eef2fb">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>合作流程：四步完成一次内容交付</h2>
+        <p>从需求梳理到上线复盘，我们以清晰的节点推进项目，让每个阶段都有可验证的成果，也让跨部门协作更轻松。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl">
+          <b>01 需求对齐</b>
+          <span>确认传播目标、受众画像、投放平台与预算区间，输出内容方向与项目排期。</span>
+        </div>
+        <div class="tl">
+          <b>02 创意与脚本</b>
+          <span>完成创意提案、故事脚本与分镜绘制，同步明确拍摄场地、演员与道具方案。</span>
+        </div>
+        <div class="tl">
+          <b>03 拍摄制作</b>
+          <span>组建制片组进入拍摄，现场执行监视与备份，完成后进入剪辑、调色与声音设计。</span>
+        </div>
+        <div class="tl">
+          <b>04 上线与复盘</b>
+          <span>按平台规范交付多版本成片，跟进投放数据，输出复盘建议用于下一轮优化。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于影视出品与品牌内容营销，客户最常问到的几个问题，我们在这里集中解答。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">一个品牌内容项目通常需要多长时间？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>常规的三分钟品牌片从需求对齐到成片交付约需四至六周，其中创意与脚本阶段约一周，拍摄一至两天，后期约两周。系列短剧因集数不同，整体周期会相应延长，我们会在立项时给出精确到天的排期表。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">京东影业传媒能否只承接拍摄环节？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>可以。我们支持从执行拍摄、后期剪辑到调色合成的单环节合作，也支持全流程出品。若客户已有成熟脚本，我们会在开机前完成一次镜头方案复核，确保执行与创意不偏差。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成片会交付哪些格式与版本？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>标准交付包含高清母版、竖版与方版适配版本，以及按不同平台建议时长截取的传播版本。同时提供无字幕、无配音的干净素材，便于后续二次剪辑与跨年度复用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">内容涉及的版权问题如何保障？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>我们在立项阶段即确认音乐、字体、素材与肖像的使用范围，并留存授权文件。涉及第三方曲库的，会提供备选授权方案，避免内容上线后出现版权争议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄是否可以跨城市执行？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>可以。京东影业传媒在多个城市拥有长期协作的制片伙伴与场地资源，跨城项目会提前完成勘景、器材对接与演员选角，尽量减少客户的现场跟进成本。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>让下一个品牌故事，从一次对话开始</h2>
+        <p>告诉我们你的传播目标与时间节点，京东影业传媒会在两个工作日内给出内容方向建议与初步预算方案。</p>
+        <a class="btn btn-ghost" href="#top">返回页面顶部</a>
+        <button class="btn btn-primary" id="copyBtn" style="background:#fff;color:var(--brand);margin-left:.6rem">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>京东影业传媒</h3>
+        <p>专注影视出品、品牌内容营销与短剧制作，以电影级标准完成品牌影像的策划、制作与传播。</p>
+      </div>
+      <div>
+        <h3>服务范围</h3>
+        <ul>
+          <li><a href="#services">影视出品与长片制作</a></li>
+          <li><a href="#services">品牌内容营销</a></li>
+          <li><a href="#services">短剧与系列短视频</a></li>
+          <li><a href="#services">纪录片与人物专访</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 京东影业传媒 · 保留所有权利</span>
+      <span>影视出品 · 品牌内容营销 · 短剧制作</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"京东影业传媒",
+  "description":"京东影业传媒专注影视出品、品牌内容营销与短剧制作，提供一站式内容制作与传播服务。",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "knowsAbout":["影视出品","品牌内容营销","短剧制作","纪录片制作","TVC广告片"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"项目咨询",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 作品筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('#workList .work');
+  var searchInput = document.getElementById('workSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(w){
+      var cat = w.getAttribute('data-cat');
+      var key = (w.getAttribute('data-key') || '') + ' ' + w.textContent;
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKw = !kw || key.toLowerCase().indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      w.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.textContent = '♥ ' + n;
+      if(liked) showToast('已为这部作品点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
